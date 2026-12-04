@@ -86,3 +86,4 @@ Reference calories and protein for logging meals to Google Health.
 | 2 sunny-side eggs | 180 | 12 g |
 | Rice alone (half the rice-cooker cup) | 250 | 5 g |
 | Ghee, 1 tbsp | 120 | 0 g |
+| Kraft Singles cheese slice (Costco), 1 slice | 60 | 3 g |
