@@ -1,6 +1,14 @@
 # Food Log
 
-Log meals to Google Health from a Claude session. Calories and protein come from [menu.md](menu.md); estimate fat and carbs.
+Log meals to Google Health from a Claude session. Calories and protein come from [menu.md](menu.md).
+
+## Logging rules
+
+- For any branded, restaurant or new food, search online for its real nutrition (label, brand site, restaurant menu, FatSecret) before estimating. Estimate only when nothing reliable is found, and say so.
+- Every entry includes calories, protein, fat, carbs, fiber, sugar and sodium (`DIETARY_FIBER`, `SUGAR`, `SODIUM` in `nutrients`; sodium in grams).
+- Log at the time eaten in America/New_York. Ask or state the assumption when the time or day is unclear.
+- "A bowl" means 3/4 of the user's Corelle 18 oz bowl unless stated otherwise. A "small plate" of chips is about 1 oz.
+- Show calories, protein, fat and carbs in summaries; flag low protein (target 100 g/day) and late-night snacking.
 
 ## Credentials
 
