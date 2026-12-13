@@ -111,6 +111,7 @@ Reference calories and protein for logging meals to Google Health.
 | Kirkland frozen cheese pizza (4-pack) | whole | 1,240 | 52 g | 48 g | 152 g | — | — | — |
 | Bellacino's 8" cheese pizza | whole | 550 | 24 g | 17 g | 75 g | — | — | 1,410 mg |
 | Meijer garlic Texas toast | 1 slice | 190 | 4 g | 10 g | 21 g | 1 g | 2 g | 340 mg |
+| Buc-ee's Milk Chocolate Waffle Cones | 1 piece (5 g) | 25 | 0.3 g | 0.9 g | 3.75 g | 0.1 g | 2 g | 8 mg |
 | Bolthouse baby carrots | 1 carrot | 4 | — | 0 g | 1 g | 0.3 g | 0.5 g | 8 mg |
 | Trader Joe's peanut butter squeeze pack | 1.15 oz | 190 | 7.5 g | 16 g | 6.5 g | 2 g | 1.5 g | 120 mg |
 
