@@ -107,6 +107,7 @@ Reference calories and protein for logging meals to Google Health.
 | Kirkland nonfat Greek yogurt | 1 cup | 135 | 24 g | 0 g | 9 g | 0 g | 6 g | 85 mg |
 | Kraft Singles | 1 slice | 60 | 3 g | 4.5 g | 2 g | 0 g | 1 g | 270 mg |
 | Copper Kettle dark chocolate sea salt truffle (Costco) | 1 piece | 75 | 1 g | 6 g | 6 g | 0.75 g | 5 g | 25 mg |
+| Trader Joe's pineapple juice | 1 cup (8 oz) | 120 | 1 g | 0 g | 29 g | 0 g | 28 g | 10 mg |
 | Panera kids mac & cheese | 1 | 470 | 17 g | 31 g | 34 g | 1 g | 7.5 g | 1,100 mg |
 | Kirkland frozen cheese pizza (4-pack) | whole | 1,240 | 52 g | 48 g | 152 g | — | — | — |
 | Bellacino's 8" cheese pizza | whole | 550 | 24 g | 17 g | 75 g | — | — | 1,410 mg |
