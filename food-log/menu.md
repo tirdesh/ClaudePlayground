@@ -105,7 +105,7 @@ Reference calories and protein for logging meals to Google Health.
 | IZZE Sparkling (blackberry / green apple) | 8.4 oz can | 70 | 0 g | 0 g | 15 g | 0 g | 14 g | 10 mg |
 | IZZE Sparkling Mango | 8.4 oz can | 70 | 0 g | 0 g | 16 g | 0 g | 15 g | 10 mg |
 | Trader Joe's mini milk chocolate bar | 1 bar (18 g) | 100 | 1 g | 6.5 g | 10 g | 0.5 g | 9 g | 15 mg |
-| Buc-ee's jalapeño cheddar crunchy cheese curls | handful (~28 g) | 145 | 2 g | 9.5 g | 14 g | 0.5 g | 1 g | 300 mg |
+| Buc-ee's jalapeño cheddar crunchy cheese curls | ~20 curls (28 g) | 145 | 2 g | 9.5 g | 14 g | 0.5 g | 1 g | 300 mg |
 | Noosa blueberry yogurt | 8 oz | 270 | 11 g | 11 g | 33 g | 0 g | 32 g | 120 mg |
 | Kirkland nonfat Greek yogurt | 1 cup | 135 | 24 g | 0 g | 9 g | 0 g | 6 g | 85 mg |
 | Kraft Singles | 1 slice | 60 | 3 g | 4.5 g | 2 g | 0 g | 1 g | 270 mg |
