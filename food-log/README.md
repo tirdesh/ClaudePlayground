@@ -8,6 +8,7 @@ Log meals to Google Health from a Claude session. Calories and protein come from
 - Every entry includes calories, protein, fat, carbs, fiber, sugar and sodium (`DIETARY_FIBER`, `SUGAR`, `SODIUM` in `nutrients`; sodium in grams).
 - Log at the time eaten in America/New_York. Ask or state the assumption when the time or day is unclear.
 - "A bowl" means 3/4 of the user's Corelle 18 oz bowl unless stated otherwise. A "small plate" of chips is about 1 oz.
+- The user also uses a Target Threshold 18.5 oz square porcelain cereal bowl; a "bowlful" in it is logged as about 14 oz (3/4 full) unless stated otherwise.
 - Food preferences: vegetarian plus eggs; dislikes tofu (suggest paneer, egg whites, Greek yogurt, chana/dal, soya chunks instead).
 - Show calories, protein, fat and carbs in summaries; flag low protein (target 100 g/day) and late-night snacking.
 

@@ -100,6 +100,7 @@ Reference calories and protein for logging meals to Google Health.
 | Chester's Fries | 1 oz | 145 | 2 g | 7 g | 18 g | 1 g | 0 g | 280 mg |
 | Kurkure Masala Munch | 1 oz | 155 | 2 g | 9.5 g | 16 g | — | 1 g | 230 mg |
 | Haldiram's Aloo Bhujia | 100 g | 584 | 10 g | 41.5 g | 42 g | — | — | 849 mg |
+| Street-style fried Barilla spaghetti w/ egg & paneer | bowl (~14 oz) | 650 | 23 g | 39 g | 54 g | 4 g | 4 g | 900 mg |
 | Haldiram's Boondi Masala | 100 g | 560 | 8.6 g | 40 g | 40 g | — | — | 857 mg |
 | Loacker Minis | 1 piece | 50 | 0.7 g | 2.8 g | 6 g | — | 3 g | 10 mg |
 | IZZE Sparkling (blackberry / green apple) | 8.4 oz can | 70 | 0 g | 0 g | 15 g | 0 g | 14 g | 10 mg |
