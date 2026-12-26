@@ -103,6 +103,7 @@ Reference calories and protein for logging meals to Google Health.
 | Street-style fried Barilla spaghetti w/ egg & paneer | bowl (~14 oz) | 650 | 23 g | 39 g | 54 g | 4 g | 4 g | 900 mg |
 | Haldiram's Boondi Masala | 100 g | 560 | 8.6 g | 40 g | 40 g | — | — | 857 mg |
 | Loacker Minis | 1 piece | 50 | 0.7 g | 2.8 g | 6 g | — | 3 g | 10 mg |
+| Loacker Gardena hazelnut | 2 pieces (27 g) | 140 | 2.2 g | 7.8 g | 15.5 g | 0.6 g | 8 g | 35 mg |
 | IZZE Sparkling (blackberry / green apple) | 8.4 oz can | 70 | 0 g | 0 g | 15 g | 0 g | 14 g | 10 mg |
 | IZZE Sparkling Mango | 8.4 oz can | 70 | 0 g | 0 g | 16 g | 0 g | 15 g | 10 mg |
 | Trader Joe's mini milk chocolate bar | 1 bar (18 g) | 100 | 1 g | 6.5 g | 10 g | 0.5 g | 9 g | 15 mg |
